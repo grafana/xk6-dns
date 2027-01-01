@@ -7,6 +7,6 @@ permissions: {}
 
 jobs:
   assign-maintainer:
-    uses: grafana/k6/.github/workflows/issue-auto-assign.yml@e0887846143ab176d4b5483c9d52cf3b3e009f1a  # v2.3.0
+    uses: grafana/k6/.github/workflows/issue-auto-assign.yml@dd9395906d48437a8d7ab53e309afa47ad8d67e0  # v2.4.0
     permissions:
       issues: write
