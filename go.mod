@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/grafana/sobek v0.0.0-20261105103427-a5b602015248
-	github.com/miekg/dns v1.1.73
+	github.com/miekg/dns v1.1.74
 	github.com/stretchr/testify v1.12.1
 	go.k6.io/k6/v2 v2.4.0
 )
